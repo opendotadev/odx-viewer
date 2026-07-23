@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+dist/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+.claude/
+
+# Agent guidance files — local only
+CLAUDE.md
+AGENTS.md
+
+# Real vehicle ODX/PDX data is confidential — never commit it.
+*.pdx
+*.odx
+*.odx-*
+uploads/
+
+# Allow the bundled sample
+!public/somersault.pdx
+
+# Environment
+.env*
+
+# Scratch dir for local dev
+local/

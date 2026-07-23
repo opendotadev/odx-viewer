@@ -1,0 +1,39 @@
+{
+  "name": "odx-viewer",
+  "version": "0.1.0",
+  "description": "Browser-based ODX/PDX diagnostic database viewer with encode/decode workbench",
+  "type": "module",
+  "license": "Apache-2.0 WITH Commons-Clause-1.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/opendotadev/odx-viewer.git"
+  },
+  "homepage": "https://github.com/opendotadev/odx-viewer",
+  "bugs": {
+    "url": "https://github.com/opendotadev/odx-viewer/issues"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "^0.9.10",
+    "jszip": "^3.10.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.2",
+    "@types/node": "^26.1.1",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "jsdom": "^25.0.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vitest": "^2.1.9"
+  }
+}
